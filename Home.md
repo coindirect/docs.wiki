@@ -2,4 +2,4 @@ Welcome to the Coindirect Wiki. Here we will try explain all the elements you ne
 
 Please stand by as we start creating our Wiki Pages and Content.
 
-![Test Image](https://github.com/unicorn.png)
+![Test Image](https://github.com/coindirect/docs/blob/master/src/images/coindirect-brandmark-red.png)
