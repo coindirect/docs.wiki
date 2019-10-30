@@ -1,5 +1,3 @@
-### About our API
-
 Coindirect has a fully featured API, giving integrators complete control over their accounts. When interacting with the API you would need to generate a set(s) of API keys and secrets.
 
 ### Our API Docs
