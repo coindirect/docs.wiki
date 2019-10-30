@@ -2,7 +2,7 @@ Coindirect has a fully featured API, giving integrators complete control over th
 
 ### Our API Docs
 
-* [FULL Api Docs](http://docs.coindirect.com)
-* [Payments Api](docs.coindirect.com/payments/)
-* [Quotes Api](hocs.coindirect.com/quotes/)
-* [Wallets Api](hocs.coindirect.com/wallets/)
+* [Full Api](http://docs.coindirect.com)
+* [Payments Api](http://docs.coindirect.com/payments/)
+* [Quotes Api](http://docs.coindirect.com/quotes/)
+* [Wallets Api](http://docs.coindirect.com/wallets/)
