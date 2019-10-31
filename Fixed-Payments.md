@@ -6,10 +6,12 @@ Coindirect offers their merchants a method of integrating directly with our API 
 
 When generating payments you *need a float* in the wallet you are *settling from* and *settling into*. Wallet are more accurately managed from your [Coindirect Wallets](https://www.coindirect.com) webapp. Basic KYC and account management is also done from here.
 
-### Prerequisites
+### Pre-requisites
 
-1 Coindirect Account. Completed and Fully KYC.
-1 Merchant
+1. Coindirect Account. Completed and Fully KYC. ([www.coindirect.com](https://www.coindirect.com))
+1. Fiat or Crypto wallet to assign to a Merchant ID
+1. Completed Document Uploads to become a Merchant ([merchants.coindirect.com](https://merchants.coindirect.com))
+1. Merchant ID(s) to create your payments with.
 
 ### What next? 
 
