@@ -11,3 +11,9 @@ Coindirect offer Merchants two types of transaction methods, **Buy Links** and *
 * [Fixed Payment Link overview](https://github.com/coindirect/docs/wiki/Fixed-Payments)
 * [How to generate a Fixed Payment Link](https://github.com/coindirect/docs/wiki/Generate-a-Fixed-Payment-Link)
 * [Fixed Payment Link user journey example](https://github.com/coindirect/docs/wiki/Fixed-Payment-Link-user-journey)
+
+#### About the Marchant Portal
+
+Coindirect offers it's merchants a separate interface for managing their merchant activities.
+
+![](https://github.com/coindirect/docs/blob/master/src/images/coindirect-merchant-details.png)
