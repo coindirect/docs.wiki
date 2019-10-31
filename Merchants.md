@@ -1,1 +1,1 @@
-Coming soon!
+![Coindirect Merchant Offerings](https://github.com/coindirect/docs/blob/master/src/images/coindirect-merchant-offerings.png)
