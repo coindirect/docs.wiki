@@ -2,9 +2,9 @@
 
 Coindirect offers their merchants a method of integrating directly with our API to generate payments.
 
-### Are *Fixed Payment Links* right for you?
+### Are **Buy Links** right for you?
 
-When generating payments you *need a float* in the wallet you are *settling from* and *settling into*. Wallet are more accurately managed from your [Coindirect Wallets](https://www.coindirect.com) webapp. Basic KYC and account management is also done from here.
+Buy link are quick and easy. They offer you a drop in solution to let your users to buy cryptocurrency, and fund a wallet of their choosing.
 
 ### Pre-requisites
 
