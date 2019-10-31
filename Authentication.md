@@ -19,3 +19,7 @@ API keys can be generated from either:
 
 ![API Key Screen A](https://github.com/coindirect/docs/blob/master/src/images/coindirect-apikey-screen-a.png)
 ![API Key Screen B](https://github.com/coindirect/docs/blob/master/src/images/coindirect-apikey-screen-b.png)
+
+#### Making Authenticated call via Postman
+
+![Postman HAWK Authentication](https://github.com/coindirect/docs/blob/master/src/images/coindirect-postman-api-wallets.png)
