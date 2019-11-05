@@ -12,21 +12,21 @@ You will need to link/redirect your users to a URL that you generate with query 
 
 **Query Parameters**
 
-> **merchantId** - Your merchant code specific to your account which we will provide to you. This will be the same for every transaction.
-> _Example: fe89af10-7d4b-11e9-a2ed-067899160a60_
-> 
-> **to** - The cryptocurrency code for the cryptocurrency the user would like to purchase.
-> Example: btc, bch, eth
-> 
-> **address** - _Optional_. The on-chain address where the crypto should be sent on completion of the transaction.
-> Example: 0x67Cb438A35427a7dB62e69ec091B2372b68DEB8a
-> 
-> **url** - _Optional_. The url that the user will be returned to on successful completion of the transaction. This url needs to be url encoded.
-> Example: https%3A%2F%2Fwww.google.com%0A
-> 
-> **email** - _Optional_. The user’s email address. Used to pre-populate the form Coindirect buy form.
-> 
-> **amount** - _Optional_. The amount of cryptocurrency entered by the customer in the merchant's form.
+**merchantId** - Your merchant code specific to your account which we will provide to you. This will be the same for every transaction.
+_Example: fe89af10-7d4b-11e9-a2ed-067899160a60_
+ 
+**to** - The cryptocurrency code for the cryptocurrency the user would like to purchase.
+Example: btc, bch, eth
+
+**address** - _Optional_. The on-chain address where the crypto should be sent on completion of the transaction.
+Example: 0x67Cb438A35427a7dB62e69ec091B2372b68DEB8a
+
+**url** - _Optional_. The url that the user will be returned to on successful completion of the transaction. This url needs to be url encoded.
+Example: https%3A%2F%2Fwww.google.com%0A
+
+**email** - _Optional_. The user’s email address. Used to pre-populate the form Coindirect buy form.
+
+**amount** - _Optional_. The amount of cryptocurrency entered by the customer in the merchant's form.
 
 ### Basic URL
 
