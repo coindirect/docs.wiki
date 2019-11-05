@@ -17,7 +17,10 @@ If you are just interested in transacting with crypto personally then the [Coind
 * [Generate Fixed Payments Link](https://github.com/coindirect/docs/wiki/Fixed-Payments)
 * [Screenshots](https://github.com/coindirect/docs/wiki/Buy-Link-user-journey)
 
-Coming Soon...
+### Software
+* [Java SDK](https://github.com/coindirect/coindirect-sdk-java)
+* [Java Examples](https://github.com/coindirect/examples-java)
+* Javascript SDK Coming soon..
 
 ![Coindirect Platform](https://github.com/coindirect/docs/blob/master/src/images/coindirect-platform.png)
 
