@@ -3,5 +3,6 @@
 * [The API](https://github.com/coindirect/docs/wiki/The-API)
 * [Authentication](https://github.com/coindirect/docs/wiki/Authentication)  
 * [Merchants](https://github.com/coindirect/docs/wiki/Merchants)
-* * [Buy Links](https://github.com/coindirect/docs/wiki/Buy-Links)  
+* * [Buy Links](https://github.com/coindirect/docs/wiki/Buy-Links)
+* * * [Screenshots](https://github.com/coindirect/docs/wiki/Buy-Link-user-journey)
 * * [Fixed Payments](https://github.com/coindirect/docs/wiki/Fixed-Payments)  
