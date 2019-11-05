@@ -8,9 +8,14 @@ If you are just interested in transacting with crypto personally then the [Coind
 
 ### API integration
 
-Coming Soon...
+* [Basic Usage](https://github.com/coindirect/docs/wiki/Basic-API-Usage)
+* [Authentication](https://github.com/coindirect/docs/wiki/Authentication)
 
 ### Merchant API integration
+
+* [Generate a Buy Link](https://github.com/coindirect/docs/wiki/Generate-a-Buy-Link)
+* [Generate Fixed Payments Link](https://github.com/coindirect/docs/wiki/Fixed-Payments)
+* [Screenshots](https://github.com/coindirect/docs/wiki/Buy-Link-user-journey)
 
 Coming Soon...
 
