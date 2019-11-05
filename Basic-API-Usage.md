@@ -4,4 +4,4 @@
 
 ### Authenticated API Example
 
-Coming Soon...
+![Postman - Wallets API](https://github.com/coindirect/docs/blob/master/src/images/coindirect-postman-api-wallets.png)
