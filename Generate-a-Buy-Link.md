@@ -50,18 +50,37 @@ Once the user has [completed their journey](https://github.com/coindirect/docs/w
 
 ### Payload POST Example:
 
-> ```{
->  "type":"buy-sell",
->  "uuid":"9ac713c4-bd95-4d18-96da-548743a60722",
->  "from":"ETH",
->  "to":"ZAR",
->  "amountIn":0.13921352,
->  "amountOut":0.0425,
->  "quoteStatus":"PAYMENT_OUT_PROCESSED",
->  "paymentStatus":"SUCCESS",
->  "payoutInstruction":null
-> }
+```
+{
+  "type":"buy-sell",
+  "uuid":"9ac713c4-bd95-4d18-96da-548743a60722",
+  "from":"ETH",
+  "to":"ZAR",
+  "amountIn":0.13921352,
+  "amountOut":0.0425,
+  "quoteStatus":"PAYMENT_OUT_PROCESSED",
+  "paymentStatus":"SUCCESS",
+  "payoutInstruction":null
+}
+```
 
-Signature Example:
-af30b41781bcd9a5825227ec1a5731af57a6d9d4dadbdece729d822d89983d8e
+**Signature Example:**
+
+`6a7b15eef2478fbd2dd2a833eed17e85266a510400831b1b73f3ff6213a87cde`
+
+### Validation the signature
+
+The signature is a **SHA256 HMAC** using the merchant’s secret key (viewable on the merchant portal) of the query string and payload fields concatenated. It is recommended to validate this signature on the merchant server to avoid any tampering.
+
+If the merchant requested a return URL of `https://merchant.com/payment?paymentId=123` the signature would be calculated firstly using:
+
+```
+paymentId=123{"type":"buy-sell","uuid":"9ac713c4-bd95-4d18-96da-548743a60722","from":"ETH","to":"ZAR","amountIn":0.13921352,"amountOut":5E+2,"quoteStatus":"PAYMENT_OUT_PROCESSED","paymentStatus":"SUCCESS","payoutInstruction":null}
+```
+
+... and with a secret key of `xyz`, then the **resulting SHA256 HMAC** in hex would be:
+
+```
+6a7b15eef2478fbd2dd2a833eed17e85266a510400831b1b73f3ff6213a87cde
+```
 
