@@ -1,5 +1,6 @@
 * [Home](https://github.com/coindirect/docs/wiki)  
-* [The API](https://github.com/coindirect/docs/wiki/The-API)  
+* [Basic API Usage](https://github.com/coindirect/docs/wiki/Basic-API-Usage)  
+* [The API](https://github.com/coindirect/docs/wiki/The-API)
 * [Authentication](https://github.com/coindirect/docs/wiki/Authentication)  
 * [Merchants](https://github.com/coindirect/docs/wiki/Merchants)
 * * [Buy Links](https://github.com/coindirect/docs/wiki/Buy-Links)  
