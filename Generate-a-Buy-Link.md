@@ -68,7 +68,7 @@ Once the user has [completed their journey](https://github.com/coindirect/docs/w
 
 `6a7b15eef2478fbd2dd2a833eed17e85266a510400831b1b73f3ff6213a87cde`
 
-### Validation the signature
+### Validating the signature
 
 The signature is a **SHA256 HMAC** using the merchant’s secret key (viewable on the merchant portal) of the query string and payload fields concatenated. It is recommended to validate this signature on the merchant server to avoid any tampering.
 
