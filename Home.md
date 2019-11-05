@@ -22,6 +22,7 @@ If you are just interested in transacting with crypto personally then the [Coind
 * [Java Examples](https://github.com/coindirect/examples-java)
 * Javascript SDK Coming soon..
 
+## Platform 
 ![Coindirect Platform](https://github.com/coindirect/docs/blob/master/src/images/coindirect-platform.png)
 
 
