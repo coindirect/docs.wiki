@@ -4,5 +4,6 @@
 * [Authentication](https://github.com/coindirect/docs/wiki/Authentication)  
 * [Merchants](https://github.com/coindirect/docs/wiki/Merchants)
 * * [Buy Links](https://github.com/coindirect/docs/wiki/Buy-Links)
+* * * [Generate a Link](https://github.com/coindirect/docs/wiki/Generate-a-Buy-Link)
 * * * [Screenshots](https://github.com/coindirect/docs/wiki/Buy-Link-user-journey)
 * * [Fixed Payments](https://github.com/coindirect/docs/wiki/Fixed-Payments)  
