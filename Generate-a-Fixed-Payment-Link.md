@@ -4,7 +4,7 @@
 
 `Authentication: API Key`
 
-`GET: /api/v1/merchant`
+`**GET**: /api/v1/merchant`
 
 **REQUEST BODY**
 ```
@@ -48,7 +48,7 @@ none
 
 `Authentication: API Key`
 
-`GET: /api/v1/pay`
+`**POST**: /api/v1/pay`
 
 **REQUEST BODY**
 ```
