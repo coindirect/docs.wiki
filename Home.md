@@ -20,7 +20,7 @@ Coindirect's Payment API is available in full here: http://docs.coindirect.com/p
 
 ## Becoming a merchant
 
-To begin integration with Coindirect you will require a Merchant ID (MID). 
+To begin integration with Coindirect you will require a [Merchant ID](https://github.com/coindirect/docs/wiki/Cryptocurrency-Payment-Processing#getting-your-merchant-ids) (MID). 
 To obtain a MID please register on the following portals: 
 
 https://merchants.coindirect.com/
@@ -31,24 +31,29 @@ You are only required to upload KYC and DD documentation to https://merchants.co
 
 ## 1. Payin with crypto
 
-Once you have acquired your MID you can begin integration with the Coindirect Payments API (http://docs.coindirect.com/payments/). 
+Once you have acquired your MID you can begin integration with the Coindirect Payin Payments API. Full API available: (http://docs.coindirect.com/payments/#api-PaymentMethods-payInMethodList). 
 
-To begin integration with the Coindirect Payin services please review the [Payin API Documentation](https://github.com/coindirect/docs/wiki/Generate-a-Fixed-Payment-Link#creating-an-in-payment)
+To begin integration with the Coindirect Payin services please review the basic [Payin Documentation](https://github.com/coindirect/docs/wiki/Cryptocurrency-Payment-Processing#creating-an-in-payment)
 
 This will allow you to accept cryptocurrency payments from customers for good and services. 
 
 ## 2. Payout in crypto
 
-Using the same MID, you are able to generate payments to your customers in cryptocurrency. 
+Using the same MID you can begin integration with the Coindirect Payout Payments API. Full API available: (http://docs.coindirect.com/payments/#api-PaymentMethods-payOutMethodList). 
 
-To begin, review the [Payout Documentation](https://github.com/coindirect/docs/wiki/Generate-a-Fixed-Payment-Link#creating-an-out-payment)
+To begin integration with the Coindirect Payout services please review the basic [Payout Documentation](https://github.com/coindirect/docs/wiki/Cryptocurrency-Payment-Processing#creating-an-out-payment)
+
+This will allow you to accept cryptocurrency payments from customers for good and services. 
 
 ## 3. Payment Link
+If you would like to generate a single, unique payment link to send to a customer, please use the [Payment Link](https://github.com/coindirect/docs/wiki/Fixed-Payments) service. 
 
+These links can be attached to invoices or emailed directly to clients. 
 
 ## 4. Buy and Sell crypto links and widget
+If you are looking for fiat on and off ramps into cryptocurrency, The Coindirect [Buy and Sell services](https://github.com/coindirect/docs/wiki/Buy-Links) are the ideal solution. 
 
-
+To make use of the Coindirect Buy Widget, please use the simple [integration documentation](https://github.com/coindirect/docs/wiki/Generate-a-Buy-Link). 
 
 ### API integration
 
