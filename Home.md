@@ -55,17 +55,13 @@ If you are looking for fiat on and off ramps into cryptocurrency, The Coindirect
 
 To make use of the Coindirect Buy Widget, please use the simple [integration documentation](https://github.com/coindirect/docs/wiki/Generate-a-Buy-Link). 
 
-### API integration
+# General Integration Information
+## API integration
 
 * [Basic Usage](https://github.com/coindirect/docs/wiki/Basic-API-Usage)
 * [Authentication](https://github.com/coindirect/docs/wiki/Authentication)
 
-### Merchant API integration
-
-* [Buy Links](https://github.com/coindirect/docs/wiki/Buy-Links)
-* [Fixed Payments Links](https://github.com/coindirect/docs/wiki/Fixed-Payments)
-
-### Software
+## Software
 * [Java SDK](https://github.com/coindirect/coindirect-sdk-java)
 * [Java Examples](https://github.com/coindirect/examples-java)
 * Javascript SDK Coming soon..
