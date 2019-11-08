@@ -43,3 +43,48 @@ none
     }
 ]
 ```
+
+### Creating an “IN” payment
+
+`Authentication: API Key`
+
+`GET: /api/v1/pay`
+
+**REQUEST BODY**
+```
+{
+	"type": "IN"
+	"currency": "ZAR",
+	"amount": 500,
+	"merchantId": "{{merchantId}}",
+	"reference": "Youruniquereference001",
+	"callbackUrl": "{{callbackUrl}}",
+	"returnUrl": "{{returnUrl}}",
+}
+```
+
+**TYPICAL RESPONSE**
+
+```
+{
+   "id": 1,
+   "reference": "Youruniquereference001",
+   "uuid": "dd2d3c9d-e54a-4a9b-bffe-b467ad03c2a3",
+   "dateCreated": 1565076076654,
+   "expiryDate": 1565079676507,
+   "type": "IN",
+   "status": "PENDING",
+   "quote": {
+      ...
+   },
+   "currencies": null,
+   "payInstruction": {
+       "action": "REDIRECT",
+       "form": null,
+       "redirectUrl": "?uuid=dd2d3c9d-e54a-4a9b-bffe-b467ad03c2a3",
+       "displayParameters": null
+   },
+   "merchantId": "{{merchantId}}",
+   "returnUrl": "{{returnUrl}}"
+}
+```
