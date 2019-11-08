@@ -16,7 +16,7 @@ Registering an account at https://www.coindirect.com will give you full access t
 
 # Coindirect Payment Services
 
-Coindirect's Payment API is available in full here: http://docs.coindirect.com/payments/
+**Coindirect's Payment API is available in full here: http://docs.coindirect.com/payments/**
 
 ## Becoming a merchant
 
@@ -31,17 +31,21 @@ You are only required to upload KYC and DD documentation to https://merchants.co
 
 ## 1. Payin with crypto
 
-Once you have acquired your MID you can begin integration with the Coindirect Payin Payments API. Full API available: (http://docs.coindirect.com/payments/#api-PaymentMethods-payInMethodList). 
+Once you have acquired your MID you can begin integration with the Coindirect Payin Payments API. 
 
-To begin integration with the Coindirect Payin services please review the basic [Payin Documentation](https://github.com/coindirect/docs/wiki/Cryptocurrency-Payment-Processing#creating-an-in-payment)
+Full API available: (http://docs.coindirect.com/payments/#api-PaymentMethods-payInMethodList). 
+
+To begin integration with the Coindirect Payin services please review the basic [Payin Documentation.](https://github.com/coindirect/docs/wiki/Cryptocurrency-Payment-Processing#creating-an-in-payment) 
 
 This will allow you to accept cryptocurrency payments from customers for good and services. 
 
 ## 2. Payout in crypto
 
-Using the same MID you can begin integration with the Coindirect Payout Payments API. Full API available: (http://docs.coindirect.com/payments/#api-PaymentMethods-payOutMethodList). 
+Using the same MID you can begin integration with the Coindirect Payout Payments API. 
 
-To begin integration with the Coindirect Payout services please review the basic [Payout Documentation](https://github.com/coindirect/docs/wiki/Cryptocurrency-Payment-Processing#creating-an-out-payment)
+Full API available: (http://docs.coindirect.com/payments/#api-PaymentMethods-payOutMethodList). 
+
+To begin integration with the Coindirect Payout services please review the basic [Payout Documentation.](https://github.com/coindirect/docs/wiki/Cryptocurrency-Payment-Processing#creating-an-out-payment)
 
 This will allow you to accept cryptocurrency payments from customers for good and services. 
 
