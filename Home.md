@@ -47,7 +47,7 @@ Full API available: (http://docs.coindirect.com/payments/#api-PaymentMethods-pay
 
 To begin integration with the Coindirect Payout services please review the basic [Payout Documentation.](https://github.com/coindirect/docs/wiki/Cryptocurrency-Payment-Processing#creating-an-out-payment)
 
-This will allow you to accept cryptocurrency payments from customers for good and services. 
+This will allow you to accept cryptocurrency payments from customers for goods and services. 
 
 ## 3. Payment Link
 If you would like to generate a single, unique payment link to send to a customer, please use the [Payment Link](https://github.com/coindirect/docs/wiki/Generate-a-Fixed-Payment-Link) service. 
