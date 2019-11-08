@@ -50,7 +50,7 @@ To begin integration with the Coindirect Payout services please review the basic
 This will allow you to accept cryptocurrency payments from customers for good and services. 
 
 ## 3. Payment Link
-If you would like to generate a single, unique payment link to send to a customer, please use the [Payment Link](https://github.com/coindirect/docs/wiki/Fixed-Payments) service. 
+If you would like to generate a single, unique payment link to send to a customer, please use the [Payment Link](https://github.com/coindirect/docs/wiki/Generate-a-Fixed-Payment-Link) service. 
 
 These links can be attached to invoices or emailed directly to clients. 
 
