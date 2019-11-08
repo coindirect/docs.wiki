@@ -7,7 +7,7 @@
 * [Full Payments API](http://docs.coindirect.com/payments)
 * * [1. Payin Overview](https://github.com/coindirect/docs/wiki#1-payin-with-crypto)
 * * [2. Payout Overview](https://github.com/coindirect/docs/wiki#2-payout-in-crypto)
-* [3. Fixed Payments](https://github.com/coindirect/docs/wiki/Fixed-Payments)
+* [3. Payment Links](https://github.com/coindirect/docs/wiki/Fixed-Payments)
 * * [Generate a Payment Link](https://github.com/coindirect/docs/wiki/Generate-a-Fixed-Payment-Link)
 * [4. Buy Links](https://github.com/coindirect/docs/wiki/Buy-Links)
 * * [Generate a Buy Link](https://github.com/coindirect/docs/wiki/Generate-a-Buy-Link)
