@@ -81,10 +81,10 @@ none
    "payInstruction": {
        "action": "REDIRECT",
        "form": null,
-       "redirectUrl": "?uuid=dd2d3c9d-e54a-4a9b-bffe-b467ad03c2a3",
+       "redirectUrl": "https://business.coindirect.com/payin?uuid=dd2d3c9d-e54a-4a9b-bffe-b467ad03c2a3",
        "displayParameters": null
    },
-   "merchantId": "{{merchantId}}",
-   "returnUrl": "{{returnUrl}}"
+   "merchantId": "...",
+   "returnUrl": "..."
 }
 ```
