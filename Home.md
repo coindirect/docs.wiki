@@ -13,9 +13,8 @@ If you are just interested in transacting with crypto personally then the [Coind
 
 ### Merchant API integration
 
-* [Buy Link](https://github.com/coindirect/docs/wiki/Buy-Links)
-* [Fixed Payments Link](https://github.com/coindirect/docs/wiki/Fixed-Payments)
-* [Screenshots](https://github.com/coindirect/docs/wiki/Buy-Link-user-journey)
+* [Buy Links](https://github.com/coindirect/docs/wiki/Buy-Links)
+* [Fixed Payments Links](https://github.com/coindirect/docs/wiki/Fixed-Payments)
 
 ### Software
 * [Java SDK](https://github.com/coindirect/coindirect-sdk-java)
