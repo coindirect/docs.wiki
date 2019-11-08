@@ -58,8 +58,8 @@ none
 	"amount": 500,
 	"merchantId": "{{merchantId}}",
 	"reference": "Youruniquereference001",
-	"callbackUrl": "{{callbackUrl}}",
 	"returnUrl": "{{returnUrl}}",
+	"expiryMinutes": 1440
 }
 ```
 
