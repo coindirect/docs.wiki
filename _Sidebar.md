@@ -1,10 +1,10 @@
 * [Home](https://github.com/coindirect/docs/wiki)  
 * [Coindirect API Documentation](https://github.com/coindirect/docs/wiki/The-API)
   * [Basic API Usage](https://github.com/coindirect/docs/wiki/Basic-API-Usage) 
-  * [Authentication](https://github.com/coindirect/docs/wiki/Authentication)  
+  * [Authentication](https://github.com/coindirect/docs/wiki/Authentication)
+  * [Full Payments API](http://docs.coindirect.com/payments)
 * [Merchants](https://github.com/coindirect/docs/wiki/Merchants)
   * [Becoming a Merchant](https://github.com/coindirect/docs/wiki#becoming-a-merchant)
-* [Full Payments API](http://docs.coindirect.com/payments)
 * [1. Payin Overview](https://github.com/coindirect/docs/wiki#1-payin-with-crypto)
   * [Generate an IN payment link](https://github.com/coindirect/docs/wiki/Generate-a-Fixed-Payment-Link#creating-an-in-payment)
 * [2. Payout Overview](https://github.com/coindirect/docs/wiki#2-payout-in-crypto). 
