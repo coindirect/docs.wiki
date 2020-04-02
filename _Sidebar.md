@@ -9,7 +9,7 @@
   * [Generate an IN payment link](https://github.com/coindirect/docs/wiki/Generate-a-Fixed-Payment-Link#creating-an-in-payment)
 * [2. Payout Overview](https://github.com/coindirect/docs/wiki#2-payout-in-crypto). 
   * [Generate an OUT payment link](https://github.com/coindirect/docs/wiki/Generate-a-Fixed-Payment-Link#creating-an-out-payment)
-* [4. Buy Links](https://github.com/coindirect/docs/wiki/Buy-Links)
+* [3. Buy Links](https://github.com/coindirect/docs/wiki/Buy-Links)
   * [Generate a Buy link](https://github.com/coindirect/docs/wiki/Generate-a-Buy-Link)
   * [Screenshots](https://github.com/coindirect/docs/wiki/Buy-Link-user-journey)
 * [Test Credit Cards](https://github.com/coindirect/docs/wiki/Test-Credit-Cards)
