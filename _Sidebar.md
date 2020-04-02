@@ -11,3 +11,4 @@
 * [4. Buy Links](https://github.com/coindirect/docs/wiki/Buy-Links)
 * * [Generate a Buy Link](https://github.com/coindirect/docs/wiki/Generate-a-Buy-Link)
 * * [Screenshots](https://github.com/coindirect/docs/wiki/Buy-Link-user-journey)
+* [Test Credit Cards](https://github.com/coindirect/docs/wiki/Test-Credit-Cards)
